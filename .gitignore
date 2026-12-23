@@ -1,0 +1,17 @@
+# Compilación
+bin/
+obj/
+/packages/
+
+# Generado por scripts/build-installer.sh
+/publish/
+/installer/pgsql/
+/installer/tmp_pg/
+
+# Editores
+.vs/
+.idea/
+*.user
+*.suo
+riderModule.iml
+/_ReSharper.Caches/

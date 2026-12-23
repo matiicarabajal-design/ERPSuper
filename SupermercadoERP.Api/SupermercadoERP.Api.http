@@ -5,7 +5,7 @@ Accept: application/json
 
 ###
 
-GET {{SupermercadoERP.Api_HostAddress}}/weatherforecast/
+GET {{SupermercadoERP.Api_HostAddress}}/api/v1/health
 Accept: application/json
 
 ###
